@@ -1,0 +1,144 @@
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:33:38 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\AppData\Local\Temp\testng-eclipse--2126418825\testng-customsuite.xml
+
+2025-10-22 06:33:38 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2025-10-22 06:33:44 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 06:33:45 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 06:33:45 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 06:33:45 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 06:33:47 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 06:33:47 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@5eb2172: 205 ms
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@41ffaeb8: 1 ms
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@6a48a7f3: 12 ms
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@129fed45: 11 ms
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@7a2b1eb4: 14 ms
+2025-10-22 06:33:48 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@702c436b: 0 ms
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-10-22 06:36:21 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\AppData\Local\Temp\testng-eclipse-1802514349\testng-customsuite.xml
+
+2025-10-22 06:36:21 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 10 ms.
+2025-10-22 06:36:27 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 06:36:27 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 06:36:28 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 06:36:28 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 06:36:30 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 06:36:30 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@5fb65013: 259 ms
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@38a1a26: 9 ms
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@12ffd1de: 29 ms
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7c2b58c0: 18 ms
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@10fbbdb: 33 ms
+2025-10-22 06:36:31 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@23f3dbf0: 1 ms
+2025-10-22 07:10:55 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\CrossBrowserTesting.xml
+
+2025-10-22 07:11:08 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 07:11:09 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 07:11:10 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 07:11:10 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 07:11:17 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 07:11:17 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 07:12:34 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 07:12:35 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 07:12:36 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 07:12:36 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 07:12:38 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 07:12:38 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 07:25:54 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\master.xml
+
+2025-10-22 07:26:12 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 07:26:13 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 07:26:14 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 07:26:14 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 07:26:19 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 07:26:19 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 17:51:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\master.xml
+
+2025-10-22 17:51:41 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 17:51:42 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 17:51:43 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 17:51:43 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 17:51:44 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 17:51:44 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 17:52:00 INFO  TC002_LoginPage:14 - *****TC_002__lOGINpAGE*******
+2025-10-22 17:58:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\master.xml
+
+2025-10-22 17:58:24 INFO  TC001_AccountRegstrationTest:17 - *****Starting TC001_AccountRegistrationPage*****
+2025-10-22 17:58:24 INFO  TC001_AccountRegstrationTest:22 - clicked my account link
+2025-10-22 17:58:25 INFO  TC001_AccountRegstrationTest:24 - Clicking on Registration link
+2025-10-22 17:58:25 INFO  TC001_AccountRegstrationTest:26 - providing customewr details
+2025-10-22 17:58:27 INFO  TC001_AccountRegstrationTest:39 - Validating expected msg
+2025-10-22 17:58:27 INFO  TC001_AccountRegstrationTest:47 - *******Finished TC001******
+2025-10-22 17:58:43 INFO  TC002_LoginPage:14 - *****TC_002__lOGINpAGE*******
+2025-10-22 18:00:53 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\master.xml
+
+2025-10-22 18:01:04 INFO  TC002_LoginPage:14 - *****TC_002__lOGINpAGE*******
+2025-10-22 18:03:14 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\AKSISODI\eclipse-workspace\OpenCartV122\master.xml
+
+2025-10-22 18:03:26 INFO  TC002_LoginPage:14 - *****TC_002__lOGINpAGE*******
